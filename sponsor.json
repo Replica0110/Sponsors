@@ -1,8 +1,14 @@
 {
-  "update_time": "2026-12-04 21:26:36",
-  "update_timestamp": 1796390796,
-  "total_count": 5,
+  "update_time": "2026-12-05 15:55:07",
+  "update_timestamp": 1796457307,
+  "total_count": 6,
   "sponsors": [
+    {
+      "name": "Jesse",
+      "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png",
+      "timestamp": 1796450091,
+      "time": "2026-12-05 13:54:51"
+    },
     {
       "name": "爱发电用户_e1139",
       "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/",
